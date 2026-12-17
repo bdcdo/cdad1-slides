@@ -120,15 +120,39 @@
   "arquivo": "aula21/aula21.pdf"
  },
  {
+  "aula": "22",
+  "data": "qua 04/11",
+  "titulo": "Extração com modelos de linguagem e comparação com regex",
+  "arquivo": "aula22/aula22.pdf"
+ },
+ {
   "aula": "23",
   "data": "ter 10/11",
   "titulo": "O cliente novo e consultas ruins",
   "arquivo": "aula23/aula23.pdf"
  },
  {
+  "aula": "24",
+  "data": "qua 11/11",
+  "titulo": "Viés de seleção, amostra e desenho de coleta",
+  "arquivo": "aula24/aula24.pdf"
+ },
+ {
+  "aula": "25",
+  "data": "ter 17/11",
+  "titulo": "Do formulário ao codebook: criar e validar",
+  "arquivo": "aula25/aula25.pdf"
+ },
+ {
   "aula": "26",
   "data": "qui 19/11",
   "titulo": "Manipular a base em código (parte 1)",
   "arquivo": "aula26/aula26.pdf"
+ },
+ {
+  "aula": "27",
+  "data": "ter 24/11",
+  "titulo": "Manipular a base em código (parte 2)",
+  "arquivo": "aula27/aula27.pdf"
  }
 ]
